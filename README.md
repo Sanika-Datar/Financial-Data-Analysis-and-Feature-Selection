@@ -5,7 +5,7 @@ A financial data analysis project using MS Excel to examine the relationship bet
 This project focuses on analysing financial data using MS Excel to examine the relationships between Unit Price, Cost of Goods Sold (COGS), and Total Sales. It uses statistical techniques to understand the data and identify relevant features for predicting Total Sales.
 
 ## Tools Used
-- MS Excel
+- Microsoft Excel
 
 ## Analysis Performed
 - Correlation Analysis
